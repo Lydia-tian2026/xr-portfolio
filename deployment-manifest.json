@@ -1,0 +1,452 @@
+{
+  "version": "V1.1",
+  "files": [
+    {
+      "path": "README-离线使用.txt",
+      "size": 835,
+      "sha": "a37f36fa8c3b2928461bb0fd1992fe5b18b6531d",
+      "parts": []
+    },
+    {
+      "path": "app.js",
+      "size": 24253,
+      "sha": "afa681750b5872926acd247fd6aea160ac13defa",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-cover.jpg",
+      "size": 76011,
+      "sha": "b1711dc2f1a24e55e3d318ea478bcc8d8fe70b23",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-exhibit.jpg",
+      "size": 26674,
+      "sha": "4dc122c854088e948e8631497b32422b5adc7f51",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-installation.jpg",
+      "size": 61117,
+      "sha": "ad6a357b331f8773703f1586a944c7888e8fc234",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-still-a.jpg",
+      "size": 49923,
+      "sha": "da3006cd0889c6ec9d9cd61db9090db703bd7e5c",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-still-b.jpg",
+      "size": 43339,
+      "sha": "0c7d1b50bd83c96199e59a6601b8a7fb894ab549",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-vehicle.jpg",
+      "size": 104479,
+      "sha": "20ad6297f6da4ab30e8c0f682f1c066ac72831e3",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss-world.jpg",
+      "size": 22512,
+      "sha": "f99be8367022abee98ee9620c62e28fda9f3aaff",
+      "parts": []
+    },
+    {
+      "path": "assets/abyss.mp4",
+      "size": 17124767,
+      "sha": "7e6df6027eaacb9247a091c73d4bac2daa62ec26",
+      "parts": [
+        {
+          "path": "media-parts/abyss.mp4.000",
+          "size": 1572864,
+          "sha": "d584a9c4d64fd9c88fa52106a4727313d26137eb"
+        },
+        {
+          "path": "media-parts/abyss.mp4.001",
+          "size": 1572864,
+          "sha": "519d1706f8190663ee1dbc85ce7bcfd50f521972"
+        },
+        {
+          "path": "media-parts/abyss.mp4.002",
+          "size": 1572864,
+          "sha": "e55813dc9c13947ce4bb3f9f3325dc6ecbd0a03c"
+        },
+        {
+          "path": "media-parts/abyss.mp4.003",
+          "size": 1572864,
+          "sha": "c8677f5f21264b56567cbc478e42ee33fd9a56a5"
+        },
+        {
+          "path": "media-parts/abyss.mp4.004",
+          "size": 1572864,
+          "sha": "0bd67381aaeda3187f8cb8d6712c8a3017877a93"
+        },
+        {
+          "path": "media-parts/abyss.mp4.005",
+          "size": 1572864,
+          "sha": "c258912f5ad3e4d4374cd7fdf6f63e78b84393d5"
+        },
+        {
+          "path": "media-parts/abyss.mp4.006",
+          "size": 1572864,
+          "sha": "f4af1253bba7dd5872343c69b539627328990b9b"
+        },
+        {
+          "path": "media-parts/abyss.mp4.007",
+          "size": 1572864,
+          "sha": "2abae94dac80fd1d4a92f382b2a4a4f9a3752b20"
+        },
+        {
+          "path": "media-parts/abyss.mp4.008",
+          "size": 1572864,
+          "sha": "415da75c294a558aa66e94dac89ec6f91b12522b"
+        },
+        {
+          "path": "media-parts/abyss.mp4.009",
+          "size": 1572864,
+          "sha": "0b05b63433103b4e1b983282ac7c4bd85a7324b6"
+        },
+        {
+          "path": "media-parts/abyss.mp4.010",
+          "size": 1396127,
+          "sha": "34f52c21dd58d335fe1dca852e92ed4977fe8292"
+        }
+      ]
+    },
+    {
+      "path": "assets/bean-cover.jpg",
+      "size": 22501,
+      "sha": "65da1f71e695e9638a33f64cb8e6389589797818",
+      "parts": []
+    },
+    {
+      "path": "assets/bean-showcase-cover.jpg",
+      "size": 96683,
+      "sha": "8513b6efe53cd62cfdabb5a041900ada52fe086d",
+      "parts": []
+    },
+    {
+      "path": "assets/bean-showcase.mp4",
+      "size": 2131497,
+      "sha": "12250089da167bba082a4ea09690d147efe783be",
+      "parts": []
+    },
+    {
+      "path": "assets/bean-stage-1.jpg",
+      "size": 51917,
+      "sha": "dcefd63e85d9a5500af8dc0bbb725848cca12293",
+      "parts": []
+    },
+    {
+      "path": "assets/bean-stage-2.jpg",
+      "size": 52223,
+      "sha": "65c8785bb5a73ea1f50911551179e34c27918e33",
+      "parts": []
+    },
+    {
+      "path": "assets/bean-stage-3.jpg",
+      "size": 45289,
+      "sha": "3468ce4c6c6bf7f37f3466af23a4024cd55fc4fe",
+      "parts": []
+    },
+    {
+      "path": "assets/bean-stage-4.jpg",
+      "size": 33622,
+      "sha": "34188422809698a09328aa43e6e6399f3f851478",
+      "parts": []
+    },
+    {
+      "path": "assets/beanstalk.mp4",
+      "size": 5982079,
+      "sha": "cb6c60d5bced346134e6bcb06cb7884f82c08efa",
+      "parts": [
+        {
+          "path": "media-parts/beanstalk.mp4.000",
+          "size": 1572864,
+          "sha": "67b8a05495c021578569eb794bf62160108cdc5f"
+        },
+        {
+          "path": "media-parts/beanstalk.mp4.001",
+          "size": 1572864,
+          "sha": "80b7f1578090c39218ec63dc35dce6b46f9c8fd7"
+        },
+        {
+          "path": "media-parts/beanstalk.mp4.002",
+          "size": 1572864,
+          "sha": "f1a4db3ee38bc33553e13830ee49a2e3965405ee"
+        },
+        {
+          "path": "media-parts/beanstalk.mp4.003",
+          "size": 1263487,
+          "sha": "dbe9d97089b8b80ef0366342b1e77e768164d22e"
+        }
+      ]
+    },
+    {
+      "path": "assets/garden-ar.jpg",
+      "size": 42017,
+      "sha": "5d642e84197447539174024530fd477ae94c3f9c",
+      "parts": []
+    },
+    {
+      "path": "assets/garden-cover.jpg",
+      "size": 48600,
+      "sha": "7cf7a9d26bef0d1f407849379dddc354b6b5fef8",
+      "parts": []
+    },
+    {
+      "path": "assets/garden-scene.jpg",
+      "size": 62324,
+      "sha": "3ac01f4ae44870a6d3f2846e9d3f1dbe0e760ef7",
+      "parts": []
+    },
+    {
+      "path": "assets/garden-still-a.jpg",
+      "size": 28876,
+      "sha": "918b468aefa8bff03f7be205799a3e48ebdff318",
+      "parts": []
+    },
+    {
+      "path": "assets/garden-still-b.jpg",
+      "size": 26340,
+      "sha": "b5bbaacfb2a8e14df67207a08e55dcd93100d888",
+      "parts": []
+    },
+    {
+      "path": "assets/garden.mp4",
+      "size": 5239016,
+      "sha": "3a2a7ec4a5fb9d5ffafc31a58c110b9e77f1fe74",
+      "parts": [
+        {
+          "path": "media-parts/garden.mp4.000",
+          "size": 1572864,
+          "sha": "bf32bbc2e1dd5871a9e5204365ce63b0eee8f780"
+        },
+        {
+          "path": "media-parts/garden.mp4.001",
+          "size": 1572864,
+          "sha": "84ff05783220374f801ba09eb90938aa2e375475"
+        },
+        {
+          "path": "media-parts/garden.mp4.002",
+          "size": 1572864,
+          "sha": "706a7910d237fba03f1e0f11562a3dda55e130c4"
+        },
+        {
+          "path": "media-parts/garden.mp4.003",
+          "size": 520424,
+          "sha": "09437456f92b1c92547d41905db7720662463594"
+        }
+      ]
+    },
+    {
+      "path": "assets/pdf-01.jpg",
+      "size": 120185,
+      "sha": "2f1f81403ec4e7ec181153cea909b37afc3e192b",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-03.jpg",
+      "size": 211215,
+      "sha": "b21165a3e9c7a7888b61a7318fe1b1938bbb8876",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-04.jpg",
+      "size": 170538,
+      "sha": "6e64abd919d3a86e98b585e003668264fb715991",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-06.jpg",
+      "size": 156005,
+      "sha": "f95fe54afd829307c6af39eac7ff0632d061db56",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-07.jpg",
+      "size": 146642,
+      "sha": "335cb273a6530bf48dbf3ffa17d58ec11d1d46bf",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-08.jpg",
+      "size": 107225,
+      "sha": "4c7337badeb27aa3c8137b3f0c32f9657b39180f",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-09.jpg",
+      "size": 134354,
+      "sha": "6372b1915dc07a4b77ed3f34798094d45d94a43e",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-10.jpg",
+      "size": 149074,
+      "sha": "f1e2b964287ea004eb9fda838ff155416d60348b",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-11.jpg",
+      "size": 164726,
+      "sha": "677fb0eef733514125c12142464c4ebba1033c5f",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-12.jpg",
+      "size": 139058,
+      "sha": "0424b2496a974ee2110bcbbae8d24ac4d405d103",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-13.jpg",
+      "size": 100187,
+      "sha": "dfc6abef2710b5a0faca03036993ea63e42e493e",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-14.jpg",
+      "size": 127008,
+      "sha": "7d230e92727f112d8d267e4ed69ac0b1ad019747",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-16.jpg",
+      "size": 121760,
+      "sha": "004bf960b544c5058afaf71a0f1b37eb249ad8e0",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-17.jpg",
+      "size": 127464,
+      "sha": "c7d10f6927339c6cc9ba7352dd2490f71d52fcd7",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-18.jpg",
+      "size": 218608,
+      "sha": "53b3f11e777647ad6abaefb7ad53e66ff791c7eb",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-19.jpg",
+      "size": 222306,
+      "sha": "701773fc01088b817c0ebeed36a70655155c6b83",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-20.jpg",
+      "size": 235948,
+      "sha": "61858681c9a08f0fab08dff5ffee75e37a1d801e",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-21.jpg",
+      "size": 226522,
+      "sha": "a956d7869631e6671610d9d5c900336153e1ca16",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-22.jpg",
+      "size": 145278,
+      "sha": "009de73bfd678c4789b786eb379f740744ce131a",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-23.jpg",
+      "size": 152475,
+      "sha": "ad26fb27e991029da49abb54e2b2f1339bfd2d77",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-24.jpg",
+      "size": 140560,
+      "sha": "94d643254831fa7cb6b44e6d36f8b12ac2a96ae8",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-25.jpg",
+      "size": 231944,
+      "sha": "202bda698b0b0accd24dc789bca43db6c1a8b9d1",
+      "parts": []
+    },
+    {
+      "path": "assets/pdf-30.jpg",
+      "size": 212525,
+      "sha": "887f65a8dc63b6b55ab99f23df2a6526ed8ec6ec",
+      "parts": []
+    },
+    {
+      "path": "assets/story-cover.jpg",
+      "size": 92325,
+      "sha": "6d83a27cc1f4ab347ac52830c5354d234da68747",
+      "parts": []
+    },
+    {
+      "path": "assets/story-still-a.jpg",
+      "size": 6876,
+      "sha": "26741fb06ddfdf90f6a2b2679aba733514b771d5",
+      "parts": []
+    },
+    {
+      "path": "assets/story-still-b.jpg",
+      "size": 54705,
+      "sha": "b1181624b17f23856d5cad7895863393ccfa7e9d",
+      "parts": []
+    },
+    {
+      "path": "assets/storybook.mp4",
+      "size": 8089523,
+      "sha": "d189c0faf7046e89af25b29822238dc4646315c1",
+      "parts": [
+        {
+          "path": "media-parts/storybook.mp4.000",
+          "size": 1572864,
+          "sha": "3d03e74c9a7cc78dc7c2af4195bfffa2ac641616"
+        },
+        {
+          "path": "media-parts/storybook.mp4.001",
+          "size": 1572864,
+          "sha": "2777d03328b289c7f4189759996d838003d1e964"
+        },
+        {
+          "path": "media-parts/storybook.mp4.002",
+          "size": 1572864,
+          "sha": "caf9c6b1a3802b218f3e8ee95c380f05c9612729"
+        },
+        {
+          "path": "media-parts/storybook.mp4.003",
+          "size": 1572864,
+          "sha": "7fb464d96865ea06818df2da5532a760cd1c2181"
+        },
+        {
+          "path": "media-parts/storybook.mp4.004",
+          "size": 1572864,
+          "sha": "67529bb59de9e37e5424530c5bf563f8764a4208"
+        },
+        {
+          "path": "media-parts/storybook.mp4.005",
+          "size": 225203,
+          "sha": "f7da621a2720b1c538c64e8e435eb4e84550c09c"
+        }
+      ]
+    },
+    {
+      "path": "index.html",
+      "size": 6907,
+      "sha": "dae1a4fd320d90feceb7e3939df1cf06138853e3",
+      "parts": []
+    },
+    {
+      "path": "style.css",
+      "size": 21051,
+      "sha": "9b317ed713f5a3dff0a96c6a550b50d196480bf8",
+      "parts": []
+    }
+  ]
+}

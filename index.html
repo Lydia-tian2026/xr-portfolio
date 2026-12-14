@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0e10">
+  <meta name="description" content="李天的 XR 与 AI 交互设计作品集：临渊识界、种下一颗魔豆、疗愈后花园与知我境。">
+  <title>李天 Li Tian — Immersive & AI Experience</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"><i></i></div>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="李天作品集首页"><b>LI TIAN<span>.</span></b><small>XR / AI EXPERIENCE</small></a>
+    <nav aria-label="主导航">
+      <a href="#work" class="nav-link">作品<span>WORK</span></a>
+      <a href="#archive" class="nav-link">影像<span>IMAGERY</span></a>
+      <a href="#about" class="nav-link">关于<span>ABOUT</span></a>
+    </nav>
+    <a class="header-contact" href="#contact">联系我</a>
+  </header>
+  <main id="top">
+    <section class="hero" id="hero" aria-label="精选作品放映">
+      <div class="hero-media">
+        <img class="hero-poster" src="assets/abyss-cover.jpg" alt="临渊识界深海空间场景">
+        <video id="heroVideo" muted playsinline loop preload="metadata" poster="assets/abyss-cover.jpg" aria-hidden="true"></video>
+      </div>
+      <div class="hero-scrim"></div>
+      <div class="hero-grid">
+        <div class="hero-lead">
+          <div class="hero-kicker"><span class="live-mark"></span> 交互设计 / XR / AI</div>
+          <h1>REALITY<br><em>IN MOTION.</em></h1>
+          <p>让想象进入真实空间。<br>李天 · 沉浸式交互与 AI 体验作品集</p>
+        </div>
+        <div class="hero-current" aria-live="polite">
+          <span id="heroCategory" class="eyebrow">VR / HMI / AI AGENT</span>
+          <h2 id="heroTitle">临渊识界</h2>
+          <p id="heroDescription">深潜任务的智能辅助与 XR 交互</p>
+          <a class="pill-button" id="heroDetail" href="#abyss">探索项目</a>
+          <button class="icon-button hero-toggle" id="heroToggle" type="button" aria-label="暂停精选作品轮播">暂停</button>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-carousel" id="heroCarousel" role="tablist" aria-label="切换精选项目"></div>
+        <div class="hero-controls">
+          <button type="button" id="heroPrev" aria-label="上一个项目">‹</button>
+          <span id="heroCount">01 / 04</span>
+          <button type="button" id="heroNext" aria-label="下一个项目">›</button>
+        </div>
+        <a class="scroll-cue" href="#work">向下探索 <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="selection section" id="work">
+      <div class="section-top reveal">
+        <div><p class="eyebrow">SELECTED WORKS / 2024–2026</p><h2>精选作品<span class="dot">.</span></h2></div>
+        <p class="section-intro">从深海科考的沉浸式驾驶，到日常生活中的虚实融合与 AI 情绪叙事。</p>
+      </div>
+      <div class="filters" id="workFilters" aria-label="作品筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="VR">VR / 空间交互</button>
+        <button data-filter="MR">MR / 混合现实</button>
+        <button data-filter="AR">AR / AI 体验</button>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <div id="caseStudies"></div>
+
+    <section class="archive section" id="archive">
+      <div class="section-top reveal">
+        <div><p class="eyebrow">PROCESS & VISUALS</p><h2>空间图谱<span class="dot">.</span></h2></div>
+        <p class="section-intro">完整效果图、制作过程与视觉设计板。点击任一画面可放大查看。</p>
+      </div>
+      <div class="archive-controls">
+        <div id="archiveFilters" class="filters">
+          <button class="active" data-collection="all">全部</button>
+          <button data-collection="abyss">临渊识界</button>
+          <button data-collection="bean">种下一颗魔豆</button>
+          <button data-collection="garden">疗愈后花园</button>
+          <button data-collection="storybook">知我境</button>
+        </div>
+        <div class="archive-nav"><button type="button" id="archivePrev" aria-label="向左浏览图片">‹</button><button type="button" id="archiveNext" aria-label="向右浏览图片">›</button></div>
+      </div>
+      <div class="archive-strip" id="archiveStrip" tabindex="0" aria-label="可横向浏览的作品图集"></div>
+      <p class="archive-help">横向滚动浏览 · 点击展开原图</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-inner reveal">
+        <div class="about-title"><p class="eyebrow">ABOUT THE DESIGNER</p><h2>李天<br><span>LI TIAN.</span></h2></div>
+        <div class="about-body">
+          <p class="large-copy">我关注人、空间与智能之间新的交互关系。</p>
+          <p>同济大学设计创意学院交互方向硕士在读，中国美术学院数字媒体艺术本科。具备 XR 场景策划、空间叙事、实时交互原型、AI 辅助创作与视觉表达的复合背景。</p>
+          <div class="about-skills">
+            <div><h3>XR & 空间交互</h3><p>Unity · Blender · OpenXR · Rokid · Vision Pro</p></div>
+            <div><h3>AI & 产品原型</h3><p>AI 辅助创作 · 交互流程 · 智能体 · Figma</p></div>
+            <div><h3>数字内容</h3><p>三维场景 · 视觉叙事 · 动态效果 · 展陈体验</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer section" id="contact">
+      <div class="footer-main reveal">
+        <div><p class="eyebrow">LET'S GET IN TOUCH</p><h2>一起创造<br>下一种现实<span class="dot">.</span></h2></div>
+        <a class="contact-link" href="mailto:2633458@tongji.edu.cn">2633458@tongji.edu.cn</a>
+      </div>
+      <div class="footer-bottom"><span>© 2026 李天 Li Tian · Selected works</span><a href="#top">返回顶部 ↑</a></div>
+    </footer>
+  </main>
+  <dialog class="lightbox" id="lightbox" aria-label="作品媒体查看器">
+    <div class="lightbox-header"><div><p class="eyebrow" id="lightboxType"></p><h2 id="lightboxTitle"></h2></div><button type="button" id="closeLightbox" class="close-button" aria-label="关闭媒体查看器">×</button></div>
+    <div class="lightbox-content" id="lightboxContent"></div>
+    <div class="lightbox-footer"><button id="lightboxPrev" aria-label="上一张图片">‹</button><p id="lightboxCaption"></p><button id="lightboxNext" aria-label="下一张图片">›</button></div>
+  </dialog>
+  <noscript>请启用 JavaScript 以浏览完整作品集与播放影片。</noscript>
+</body>
+</html>
